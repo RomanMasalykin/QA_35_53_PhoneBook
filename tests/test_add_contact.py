@@ -180,3 +180,5 @@ def test_add_contact_duplicate_phone_rejected(authenticated_driver):
 
     contacts_page.open_contact_list()
     assert contacts_page.contact_cards_count(shared_phone) == 1
+
+# last

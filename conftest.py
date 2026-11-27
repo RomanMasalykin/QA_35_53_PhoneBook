@@ -136,3 +136,5 @@ def ensure_min_contacts(authenticated_driver):
         contacts_page.open_contact_list()
 
     return authenticated_driver
+
+# last

@@ -28,7 +28,7 @@ def test_delete_all_contacts(ensure_min_contacts):
     assert contacts_page.total_contacts_count() == 0
 
 
-
+# last
 
 
 

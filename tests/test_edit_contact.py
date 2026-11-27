@@ -294,3 +294,6 @@ def test_edit_contact_duplicate_email_negative(authenticated_driver):
     contacts_page.open_contact_details(other_contact.phone)
     contacts_page.open_edit_mode()
     assert contacts_page.get_edit_contact(contacts_page.EDIT_EMAIL_INPUT) == other_contact.email
+
+
+# last
