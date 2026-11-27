@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"User with valid data log in the system. Fill fields email and password and click on button [login]","1511","Logging of user with valid data","tests","2026-10-08","passed","2026-10-08","","test_login","",""
+"","1622","Logging of user with invalid data","tests","2026-10-08","passed","2026-10-08","","test_login","",""
+"","2011","Logging of user with invalid data","tests","2026-10-08","passed","2026-10-08","","test_login","",""
+"","5720","Logging of user with invalid data","tests","2026-10-08","broken","2026-10-08","","test_login","",""

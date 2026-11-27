@@ -1,0 +1,6 @@
+2026-10-08 18:18:20,759-INFO-conftest-Starting browser session
+2026-10-08 18:18:22,019-INFO-tests.test_login-Testing rejected login: case = create_user, username=wmcdowell@example.org
+2026-10-08 18:18:22,020-INFO-pages.login_page-Opening login form
+2026-10-08 18:18:22,440-INFO-pages.base_page-Fill('css selector', "[name='email']")withwmcdowell@example.org
+2026-10-08 18:18:22,719-INFO-pages.base_page-Fill('css selector', "input[name='password']")with8*TGCWrsCMG3
+2026-10-08 18:18:24,032-INFO-conftest-Closing browser session

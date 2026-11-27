@@ -1,0 +1,8 @@
+2026-10-08 18:18:05,914-INFO-conftest-Starting browser session
+2026-10-08 18:18:07,167-INFO-tests.test_login-Testing rejected login: case = invalid_email_user, username=masalykin@gmal.com
+2026-10-08 18:18:07,168-INFO-pages.login_page-Opening login form
+2026-10-08 18:18:07,478-INFO-pages.base_page-Fill('css selector', "[name='email']")withmasalykin@gmal.com
+2026-10-08 18:18:07,648-INFO-pages.base_page-Fill('css selector', "input[name='password']")withRomanRomanTest1$
+2026-10-08 18:18:13,005-ERROR-conftest-Test failed: tests/test_login.py::test_login_rejected[invalid_email]
+2026-10-08 18:18:13,209-INFO-conftest-Screenshot saved: E:\Python\files\QA_35_53_PhoneBook\screenshots\test_login_rejected[invalid_email]_2026-10-08_18-18-13.png
+2026-10-08 18:18:13,216-INFO-conftest-Closing browser session

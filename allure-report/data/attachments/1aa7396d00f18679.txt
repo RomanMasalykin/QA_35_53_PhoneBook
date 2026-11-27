@@ -1,0 +1,43 @@
+[32mINFO    [0m conftest:conftest.py:27 Starting browser session
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:241 Starting new HTTP connection (1): localhost:12466
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/timeouts HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/window/maximize HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/url HTTP/1.1" 200 0
+[32mINFO    [0m tests.test_login:test_login.py:27 Testing successful login: username=romanromantest1@gmail.com
+[32mINFO    [0m pages.login_page:login_page.py:26 Opening login form
+[35mDEBUG   [0m pages.base_page:base_page.py:40 Click on  ('css selector', "[href='/login']")
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:11 WebDriver find: by=css selector, value=[href='/login']
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "GET /session/03c1e3985019f73f2b128bbd65635319/element/f.E22DB462896F88AC33AD4F348D7C6495.d.04BC3F6CAE5B0558E962B2F0A684CEB3.e.4/enabled HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:15 WebDriver click
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element/f.E22DB462896F88AC33AD4F348D7C6495.d.04BC3F6CAE5B0558E962B2F0A684CEB3.e.4/click HTTP/1.1" 200 0
+[32mINFO    [0m pages.base_page:base_page.py:44 Fill('css selector', "[name='email']")withromanromantest1@gmail.com
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:11 WebDriver find: by=css selector, value=[name='email']
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:19 WebDriver change value
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element/f.E22DB462896F88AC33AD4F348D7C6495.d.04BC3F6CAE5B0558E962B2F0A684CEB3.e.6/clear HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:19 WebDriver change value
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element/f.E22DB462896F88AC33AD4F348D7C6495.d.04BC3F6CAE5B0558E962B2F0A684CEB3.e.6/value HTTP/1.1" 200 0
+[32mINFO    [0m pages.base_page:base_page.py:44 Fill('css selector', "input[name='password']")withRomanRomanTest1$
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:11 WebDriver find: by=css selector, value=input[name='password']
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:19 WebDriver change value
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element/f.E22DB462896F88AC33AD4F348D7C6495.d.04BC3F6CAE5B0558E962B2F0A684CEB3.e.9/clear HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:19 WebDriver change value
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element/f.E22DB462896F88AC33AD4F348D7C6495.d.04BC3F6CAE5B0558E962B2F0A684CEB3.e.9/value HTTP/1.1" 200 0
+[35mDEBUG   [0m pages.base_page:base_page.py:40 Click on  ('xpath', "//button[text()='Login']")
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:11 WebDriver find: by=xpath, value=//button[text()='Login']
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/execute/sync HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "GET /session/03c1e3985019f73f2b128bbd65635319/element/f.E22DB462896F88AC33AD4F348D7C6495.d.04BC3F6CAE5B0558E962B2F0A684CEB3.e.10/enabled HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:15 WebDriver click
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element/f.E22DB462896F88AC33AD4F348D7C6495.d.04BC3F6CAE5B0558E962B2F0A684CEB3.e.10/click HTTP/1.1" 200 0
+[35mDEBUG   [0m utils.slenium_listener:slenium_listener.py:11 WebDriver find: by=xpath, value=//*[text()='Sign Out']
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/element HTTP/1.1" 200 0
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "POST /session/03c1e3985019f73f2b128bbd65635319/execute/sync HTTP/1.1" 200 0
+[32mINFO    [0m conftest:conftest.py:36 Closing browser session
+[35mDEBUG   [0m urllib3.connectionpool:connectionpool.py:544 http://localhost:12466 "DELETE /session/03c1e3985019f73f2b128bbd65635319 HTTP/1.1" 200 0

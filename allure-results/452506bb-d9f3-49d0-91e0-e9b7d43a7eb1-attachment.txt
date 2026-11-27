@@ -1,0 +1,6 @@
+2026-10-08 18:18:15,437-INFO-conftest-Starting browser session
+2026-10-08 18:18:16,916-INFO-tests.test_login-Testing rejected login: case = invalid_password_user, username=RomanRomanTest1$
+2026-10-08 18:18:16,917-INFO-pages.login_page-Opening login form
+2026-10-08 18:18:17,180-INFO-pages.base_page-Fill('css selector', "[name='email']")withRomanRomanTest1$
+2026-10-08 18:18:17,346-INFO-pages.base_page-Fill('css selector', "input[name='password']")withr124$
+2026-10-08 18:18:18,541-INFO-conftest-Closing browser session
